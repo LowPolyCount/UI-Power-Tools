@@ -25,8 +25,9 @@ void UBlueprintActionProvider::ProcessFuncFromResolveMember(UFunction* Func, voi
 
 bool UBlueprintActionProvider::NativeCanExecuteAction(UObject* Entry)
 {
-	bool bRetVal = Super::NativeCanExecuteAction(Entry);
-
+	//@note: No Need to call Super since Blueprint is handled in this class 
+	
+	bLastActionResult = false;
 	if (UFunction* Func = ResolveMemberReference(BindableEvents.CanExecuteAction))
 	{
 		struct FParams {
@@ -37,16 +38,17 @@ bool UBlueprintActionProvider::NativeCanExecuteAction(UObject* Entry)
 			} Args = { this, GetParent(), Entry, false };
 
 		ProcessFuncFromResolveMember(Func, &Args);
-		bRetVal = Args.bRetVal;
+		bLastActionResult = Args.bRetVal;
 	}
 
-	return bRetVal;
+	return bLastActionResult;
 }
 
 bool UBlueprintActionProvider::NativeExecuteAction(UObject* Entry)
 {
-	bool bRetVal = Super::NativeExecuteAction(Entry);
-
+	//@note: No Need to call Super since Blueprint is handled in this class
+	
+	bLastActionResult = false;
 	if (UFunction* Func = ResolveMemberReference(BindableEvents.ExecuteAction))
 	{
 		struct FParams {
@@ -57,8 +59,8 @@ bool UBlueprintActionProvider::NativeExecuteAction(UObject* Entry)
 		} Args = { this, GetParent(), Entry, false };
 
 		ProcessFuncFromResolveMember(Func, &Args);
-		bRetVal = Args.bRetVal;
+		bLastActionResult = Args.bRetVal;
 	}
 
-	return bRetVal;
+	return bLastActionResult;
 }
