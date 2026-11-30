@@ -500,7 +500,7 @@ void UDisplayScreenComponent::PopulateWidgets(const TArray<UObject*>& Entries)
 	// tooltips and other listeners to display focus events will get the new data. 
 	if (IsFocused())
 	{
-		HandleOnFocusChange(this, FocusedWidget, true);
+		HandleWidgetOnFocusChange(FocusedWidget, true);
 	}
 }
 
