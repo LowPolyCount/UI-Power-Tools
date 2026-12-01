@@ -29,7 +29,7 @@ These components work together if they are linked, so once Data Component has re
 
 # Help & Learning
 ### Tutorials
-- If you want to see what UICS is capable of, follow [A Step-by-Step Tutorial on how to use UICS to Create a Screen](https://codeberg.org/LowPolyCount/UI-Power-Tools/wiki/Tutorial-Using-Data%2C-View%2C-Action-Components)
+- If you'd like to try out UICS, see [A Step-by-Step Tutorial on how to use UICS to Create a Screen](https://codeberg.org/LowPolyCount/UICS/wiki/Tutorial-Using-Data%2C-Display-and-Action-Components)
 
 ### Example Project
 - [The UICS Example Project](https://codeberg.org/LowPolyCount/UIPowerTools_Example) is where UICS is developed and has many UI screens showing how UICS works.
@@ -46,7 +46,7 @@ UICS is stable meaning it can be used in production code.  It has not yet hit v1
 
 # FAQ
 ### Can I use MVVM with UICS?
-Yes, UICS doesn't specify how you set the visual elements of your widgets so you can use MVVM, blueprint, slate, or whatever method you want.
+Yes, UICS doesn't specify how you set the visual elements of your widgets so you can use MVVM, blueprint, slate, whatever method you desire.
 
 ### What if I find an issue? 
 Please [Make an Issue](https://codeberg.org/LowPolyCount/UI-Power-Tools/issues/new). You can use your github account to login to Codeberg. 
